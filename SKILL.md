@@ -150,6 +150,8 @@ description: 用户要做情绪混剪 Vlog 时使用——以第一人称口播�
 
 ## 可复用资源
 
+- [examples/worked-example.md](examples/worked-example.md)：填写样例，说明每一栏的粒度与三处常见错填。**首次使用先读这个。**
+
 - [references/style-learning.md](references/style-learning.md)：参考片学习与风格证据。
 - [references/semantic-anchor-method.md](references/semantic-anchor-method.md)：语义锚点驱动的口播混剪法。
 - [references/evidence-safety.md](references/evidence-safety.md)：证据、授权、隐私和状态边界。
